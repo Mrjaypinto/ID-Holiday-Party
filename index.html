@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Holiday Party</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --night:#0c1a2a; --pine:#0e2e24; --red:#d7263d; --red2:#a3172b; --gold:#f4c95d;
@@ -16,19 +16,19 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{background:radial-gradient(ellipse at top,#173a5c 0%,var(--night) 55%,#08121d 100%) fixed;color:var(--snow);
-  font-family:Nunito,system-ui,sans-serif;font-weight:800;overflow:hidden;-webkit-tap-highlight-color:transparent}
+  font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:800;overflow:hidden;-webkit-tap-highlight-color:transparent}
 #snow{position:fixed;inset:0;pointer-events:none;z-index:0}
 #app{position:relative;z-index:1;height:100%}
 button{font:inherit;color:inherit;border:0;cursor:pointer}
 input{font:inherit}
-.display{font-family:"Mountains of Christmas",Georgia,serif;font-weight:700;letter-spacing:.02em}
+.display{font-family:Sora,system-ui,sans-serif;font-weight:700;letter-spacing:.02em}
 .hidden{display:none!important}
 
 /* ---------- HOST (big screen) ---------- */
 .host{height:100%;display:flex;flex-direction:column;padding:2.2vh 2.5vw;gap:2vh;font-size:2.2vh}
 .hbar{display:flex;align-items:center;justify-content:space-between;gap:2vw}
 .logo{font-size:5.2vh;line-height:1;color:var(--snow);text-shadow:0 .4vh 0 var(--red2)}
-.logo small{display:block;font-family:Nunito;font-size:1.8vh;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);text-shadow:none;margin-top:.6vh}
+.logo small{display:block;font-family:Plus Jakarta Sans;font-size:1.8vh;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);text-shadow:none;margin-top:.6vh}
 .chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.8vh 1.6vw;font-size:2vh}
 .codechip{font-size:2.4vh}.codechip b{color:var(--gold);letter-spacing:.15em}
 .stage{flex:1;min-height:0;display:flex;flex-direction:column;gap:2vh}
@@ -45,7 +45,7 @@ input{font:inherit}
 .qr svg{width:100%;height:100%;display:block}
 .qr.empty{display:flex;align-items:center;justify-content:center;color:var(--ink);font-size:2vh;padding:3vh}
 .url{font-size:2.6vh;color:var(--snow);word-break:break-all}
-.roomcode{font-size:10vh;line-height:1;color:var(--gold);letter-spacing:.12em;font-family:Nunito;font-weight:900}
+.roomcode{font-size:10vh;line-height:1;color:var(--gold);letter-spacing:.12em;font-family:Plus Jakarta Sans;font-weight:900}
 .label{font-size:1.7vh;letter-spacing:.25em;text-transform:uppercase;color:#9fb1c4}
 .linkset{display:flex;gap:.6vw;width:100%}
 .linkset input{flex:1;min-width:0;background:#0007;border:1px solid var(--line);border-radius:1vh;color:var(--snow);padding:1vh 1vw;font-size:1.8vh}
@@ -101,7 +101,7 @@ input{font:inherit}
 .namelist.bad span{background:#ff4f6d26;border-color:#ff4f6d88}
 .namelist.good span{background:#3fbf7f26;border-color:#3fbf7f88}
 .list-scroll{background:repeating-linear-gradient(#f7ecd4 0 3.6vh,#efdfbd 3.6vh 3.7vh);color:#3b1f14;border-radius:1vh;padding:2vh 3vw;transform:rotate(-1.2deg);box-shadow:0 1vh 3vh #0008;min-width:40vw}
-.list-scroll h3{font-family:"Mountains of Christmas",serif;font-size:5vh;color:var(--red2)}
+.list-scroll h3{font-family:Sora,sans-serif;font-size:5vh;color:var(--red2)}
 .list-scroll .ln{font-size:3vh;line-height:1.25}
 
 .track{display:grid;grid-template-columns:repeat(11,1fr);gap:.4vw;flex:1;min-height:0}
@@ -128,6 +128,53 @@ input{font:inherit}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:1vw}
 .elf{display:flex;gap:1vw;align-items:center;font-size:2.4vh;color:#dfe7ef}
 .elf .face{font-size:5vh}
+
+/* ---------- MUGS + POKER ---------- */
+.pot.mug{width:12vh;height:13vh;margin:0 auto}
+.mugsvg{width:100%;height:100%;display:block}
+.pokerrows{display:flex;flex-direction:column;gap:1vh;align-items:stretch;min-width:50vw}
+.pokerrows.dense{display:grid;grid-template-columns:1fr 1fr;gap:.8vh 1.4vw;font-size:.8em}
+.prow{display:flex;align-items:center;gap:1.2vw;background:var(--card);border:1px solid var(--line);border-radius:1.2vh;padding:.8vh 1vw;font-size:2.2vh}
+.prow .who{min-width:14vw;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prow .hand{margin-left:auto;color:var(--gold);white-space:nowrap}
+.prow .hand small{color:#9fb1c4;font-size:1.5vh}
+.prow.win{border-color:var(--mint);background:#3fbf7f26}
+.prow.lose{opacity:.7}
+.prow.santa{border-color:var(--gold)}
+.card{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#1b1b22;border-radius:.7vh;width:4.6vh;height:6.4vh;font-size:2.1vh;font-weight:900;margin-right:.35vw;box-shadow:0 .3vh .8vh #0006}
+.pokerrows.dense .card{width:3.6vh;height:5vh;font-size:1.7vh}
+.card.red{color:#c8102e}
+.card.back{background:repeating-linear-gradient(45deg,var(--red) 0 .6vh,var(--red2) .6vh 1.2vh);border:.3vh solid #fff}
+.pcards{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.pcards.two{grid-template-columns:repeat(2,minmax(0,130px));justify-content:center;gap:14px}
+.pcards.two .pcard{height:170px}.pcards.two .pcard b{font-size:44px}.pcards.two .pcard span{font-size:40px}
+.pcard{background:#fff;color:#1b1b22;border-radius:10px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:3px solid transparent;position:relative;transition:transform .15s}
+.pcard b{font-size:24px}.pcard span{font-size:22px}
+.pcard.red{color:#c8102e}
+.pcard.swap{opacity:.5;border-color:var(--gold);transform:translateY(-8px)}
+.pcard.swap::after{content:'SWAP';position:absolute;bottom:4px;font-size:10px;color:#1b1b22;letter-spacing:.1em}
+
+/* ---------- UNDER THE TREE ---------- */
+.tree{display:flex;flex-direction:column;align-items:center}
+.treetop{font-size:12vh;line-height:1;margin-bottom:-1vh}
+.gifts{display:grid;gap:.8vh;width:min(46vh,60vw)}
+.gift{aspect-ratio:1.25;border-radius:.8vh;background:linear-gradient(90deg,transparent 43%,#fff9 43% 57%,transparent 57%),linear-gradient(transparent 40%,#fff9 40% 55%,transparent 55%),var(--g);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 .4vh 0 #0005;position:relative}
+.gift .gl{font-size:2.2vh;background:#0009;border-radius:99px;padding:.1vh .7vw;color:#fff}
+.gift .gp{position:absolute;bottom:.3vh;font-size:1.5vh;background:#000a;border-radius:99px;padding:0 .5vw;max-width:100%;overflow:hidden;white-space:nowrap}
+.gift.safe,.gift.coal{background:#ffffff14;border:2px solid var(--mint)}
+.gift.coal{border-color:var(--naughty);background:#ff4f6d22}
+.gift.safe .gl,.gift.coal .gl{background:none;font-size:4vh}
+.choices.c4{grid-template-columns:repeat(4,1fr)}
+
+/* ---------- SOLO PRACTICE ---------- */
+.solo{display:flex;height:100%}
+#hostapp{flex:1;min-width:0;height:100%}
+#phoneapp{width:390px;flex:none;height:100%;border-left:1px solid var(--line);background:#0006}
+.soloGames{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4vh 1.2vw;max-width:64vw}
+.soloGame{background:var(--card);border:1px solid var(--line);border-radius:1.6vh;padding:2vh 1.2vw;display:flex;flex-direction:column;gap:.8vh;align-items:center;text-align:center;font-size:1.7vh;color:#cfd8e3;line-height:1.35}
+.soloGame:hover{border-color:var(--gold);background:#f4c95d1a}
+.soloGame .em{font-size:5vh}.soloGame b{font-size:2.4vh;color:var(--snow)}
+@media (max-width:860px){.solo{flex-direction:column}#hostapp{height:56vh;flex:none}#phoneapp{width:100%;flex:1;border-left:0;border-top:1px solid var(--line)}.soloGames{grid-template-columns:1fr 1fr;max-width:none}}
 
 /* ---------- PHONE ---------- */
 .phone{min-height:100%;height:100%;display:flex;flex-direction:column;padding:16px;gap:14px;font-size:17px;overflow-y:auto}
@@ -173,6 +220,65 @@ input{font:inherit}
 .err{color:var(--naughty);text-align:center;min-height:20px;font-size:15px}
 .spin{width:40px;height:40px;border:4px solid #ffffff33;border-top-color:var(--gold);border-radius:50%;animation:spin 1s linear infinite;margin:0 auto}
 @keyframes spin{to{transform:rotate(360deg)}}
+
+/* ================= GLASS THEME (layered over the base styles) ================= */
+:root{--red:#ff3b5c;--red2:#c3193a;--gold:#ffd166;--mint:#2ee59d;--naughty:#ff5c7a;--ice:#bfe9ff;
+  --a:#ff3b5c;--b:#3b82f6;--c:#f59e0b;--d:#10b981;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.16);
+  --hl:inset 0 1px 0 rgba(255,255,255,.22);--sh:0 18px 40px -14px rgba(0,0,0,.6);
+  --glassbg:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.035))}
+body{background:radial-gradient(60vw 55vh at 6% -5%,rgba(255,59,92,.30),transparent 60%),radial-gradient(55vw 50vh at 104% 8%,rgba(46,229,157,.18),transparent 62%),radial-gradient(75vw 60vh at 50% 112%,rgba(59,130,246,.32),transparent 62%),linear-gradient(180deg,#0b1124,#060914) fixed;font-family:Plus Jakarta Sans,system-ui,sans-serif;font-weight:700;color:#f4f7fb}
+.display{font-family:Sora,system-ui,sans-serif;font-weight:800;letter-spacing:-.03em}
+.big{font-size:6.2vh}.huge{font-size:9vh}
+.logo{font-family:Sora,system-ui,sans-serif;font-size:4vh;font-weight:800;letter-spacing:-.03em;background:linear-gradient(180deg,#fff 30%,var(--ice));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.logo small{-webkit-text-fill-color:var(--gold);font-family:Plus Jakarta Sans,sans-serif;font-size:1.4vh;letter-spacing:.34em;font-weight:700}
+.panel,.chip,.soloGame,.status,.prow,.fopt,.list-scroll{background:var(--glassbg);border:1px solid var(--line);box-shadow:var(--hl),var(--sh);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+.panel{border-radius:2.6vh}
+.tile,.namelist span,.lane,.keypad button,.tog,.field input,.choice,.emojis button,.linkset input,.settings select{background:var(--glassbg);box-shadow:var(--hl);border:1px solid var(--line)}
+.tile{border-radius:1.6vh}
+.tile.done{background:linear-gradient(180deg,rgba(46,229,157,.28),rgba(46,229,157,.08));border-color:rgba(46,229,157,.7)}
+.tile.naughty{background:linear-gradient(180deg,rgba(255,92,122,.22),rgba(255,92,122,.06));border-color:rgba(255,92,122,.45)}
+.tile.risk{box-shadow:var(--hl),0 0 0 2px rgba(255,92,122,.6),0 0 22px -4px rgba(255,92,122,.7)}
+.tile .em{display:flex;font-size:2.6vh}
+.btn,.pbtn{background:linear-gradient(180deg,rgba(255,255,255,.30),rgba(255,255,255,0) 52%),linear-gradient(135deg,#ff6a83,#e11d48 55%,#b3123a);border:1px solid rgba(255,255,255,.25);border-radius:999px;box-shadow:var(--hl),0 12px 26px -10px rgba(255,59,92,.75);font-weight:800;letter-spacing:.01em}
+.btn:active,.pbtn:active{transform:translateY(1px);box-shadow:var(--hl),0 4px 12px -6px rgba(255,59,92,.7)}
+.btn.ghost,.pbtn.ghost{background:var(--glassbg);box-shadow:var(--hl);border:1px solid var(--line)}
+.opt,.choice.o0,.choice.o1,.choice.o2,.choice.o3{border:1px solid rgba(255,255,255,.28);box-shadow:var(--hl),0 14px 30px -16px rgba(0,0,0,.8)}
+.opt.o0,.choice.o0{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0) 50%),linear-gradient(135deg,#ff6a83,#d81b45)}
+.opt.o1,.choice.o1{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0) 50%),linear-gradient(135deg,#60a5fa,#2563eb)}
+.opt.o2,.choice.o2{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0) 50%),linear-gradient(135deg,#fbbf24,#d97706)}
+.opt.o3,.choice.o3{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0) 50%),linear-gradient(135deg,#34d399,#059669)}
+.opt{border-radius:2vh}.opt .k,.choice .k{background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.3)}
+.opt.right{outline:none;box-shadow:var(--hl),0 0 0 .4vh #fff,0 0 40px -6px rgba(255,255,255,.6)}
+.timer{height:1.1vh;background:rgba(255,255,255,.1);box-shadow:inset 0 1px 3px rgba(0,0,0,.5)}
+.timer i{background:linear-gradient(90deg,#2ee59d,#ffd166,#ff3b5c);box-shadow:0 0 14px rgba(255,209,102,.55)}
+.roomcode{font-family:Sora,sans-serif;font-weight:800;background:linear-gradient(180deg,#fff2c4,var(--gold) 55%,#e0a422);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 .6vh 1.4vh rgba(255,209,102,.35))}
+.qr{border-radius:2.6vh;box-shadow:0 0 0 .6vh rgba(255,255,255,.12),0 20px 50px -12px rgba(0,0,0,.7)}
+.list-scroll{background:linear-gradient(180deg,rgba(255,92,122,.26),rgba(255,92,122,.06));border-color:rgba(255,92,122,.55);color:#fff;transform:none;border-radius:2.6vh;padding:3vh 4vw;box-shadow:var(--hl),0 0 70px -12px rgba(255,59,92,.7);min-width:36vw}
+.list-scroll h3{font-family:Sora,sans-serif;font-weight:800;color:#fff;font-size:4.4vh;letter-spacing:-.03em;margin-bottom:1.2vh}
+.list-scroll .ln{display:flex;align-items:center;justify-content:center;gap:1vw;font-size:3vh;padding:.7vh 0;border-top:1px solid rgba(255,255,255,.12)}
+.lane.goal{background:linear-gradient(180deg,rgba(255,209,102,.28),rgba(255,209,102,.06));border:1px solid rgba(255,209,102,.6);box-shadow:var(--hl),0 0 30px -8px rgba(255,209,102,.6)}
+.fopt.yes{background:linear-gradient(180deg,rgba(46,229,157,.32),rgba(46,229,157,.08));border-color:rgba(46,229,157,.8)}
+.fopt.no{background:linear-gradient(180deg,rgba(255,92,122,.24),rgba(255,92,122,.05));border-color:rgba(255,92,122,.6)}
+.prow.win{background:linear-gradient(180deg,rgba(46,229,157,.26),rgba(46,229,157,.06));border-color:rgba(46,229,157,.7)}
+.status.nice{background:linear-gradient(180deg,rgba(46,229,157,.22),rgba(46,229,157,.05));border-color:rgba(46,229,157,.55)}
+.status.naughty{background:linear-gradient(180deg,rgba(255,92,122,.22),rgba(255,92,122,.05));border-color:rgba(255,92,122,.55)}
+.status{border-radius:22px}.status .em{font-size:56px}
+.choice{border-radius:16px}.tog{border-radius:16px}.field input{border-radius:14px}
+.tog.on{background:linear-gradient(180deg,rgba(46,229,157,.3),rgba(46,229,157,.08));border-color:rgba(46,229,157,.8)}
+.card,.pcard{background:linear-gradient(180deg,#ffffff,#eef1f6);box-shadow:inset 0 1px 0 #fff,0 .5vh 1.2vh rgba(0,0,0,.45)}
+.card.back{background:linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,0) 50%),repeating-linear-gradient(45deg,#e11d48 0 .5vh,#b3123a .5vh 1vh)}
+.gift{border-radius:1.2vh;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -.6vh 1vh rgba(0,0,0,.2),0 .8vh 1.6vh -.4vh rgba(0,0,0,.6)}
+.soloGame:hover{border-color:rgba(255,209,102,.7);box-shadow:var(--hl),0 0 30px -8px rgba(255,209,102,.5)}
+.elf .face{font-size:3.8vh;display:flex}
+.av{width:1.25em;height:1.44em;display:inline-block;vertical-align:-.36em;flex:none;filter:drop-shadow(0 .12em .2em rgba(0,0,0,.45))}
+.racer .em{font-size:2.5vh;display:flex}
+.pod .em{font-size:8vh;display:flex;justify-content:center}
+.emojis{grid-template-columns:repeat(7,1fr)}
+.emojis button{padding:6px 0;border-radius:12px;border:2px solid transparent;display:flex;justify-content:center}
+.emojis button .av{width:30px;height:35px}
+.emojis button.on{border-color:var(--gold);background:linear-gradient(180deg,rgba(255,209,102,.3),rgba(255,209,102,.06))}
+.ptop .me .av{width:20px;height:23px}
+.label{letter-spacing:.2em}
 </style>
 </head>
 <body>
@@ -2505,7 +2611,10 @@ const CONFIG = {
   RACE_GOAL: 10,       // spaces to the North Pole
   RACE_MAX_ROUNDS: 8,
   RACE_TIME: 15,
-  ID_PREFIX: 'holidayparty-xmas-'
+  ID_PREFIX: 'holidayparty-xmas-',
+  // Relay server so phones on cellular data can connect. Open Relay (free, no account) is used by default.
+  // Optional backup: paste your own TURN login here (e.g. a free ExpressTURN account), then re-upload the file.
+  TURN: { urls: [], username: '', credential: '' }
 };
 
 /* ---------------- CONTENT ---------------- */
@@ -2574,26 +2683,61 @@ const RACE = [
  {p:'Ingredients in gingerbread',t:['Ginger','Molasses','Flour','Cinnamon','Cloves'],f:['Garlic','Ketchup','Cheddar','Basil','Mayonnaise']},
 ];
 
-const EMOJIS = ['🎅','🤶','🧝','⛄','🦌','🐧','🎄','⭐','🍪','🎁','🔔','❄️','🧸','🍭','🦉','🦊','🐿️','🧦','🥶','🐻','☃️'];
-const ELF = ['Jingles the Head Elf','🧝'];
+// Player look = a glossy ornament in one of these colours, with the player's initials on it
+const ORN_COLS = ['#ff3b5c','#ffd166','#2ee59d','#38bdf8','#a78bfa','#fb7185','#f97316','#14b8a6','#facc15','#6366f1','#ec4899','#94a3b8','#22c55e','#0ea5e9'];
+const EMOJIS = ORN_COLS.map((c,i)=>'c'+i);
+const ELF = ['Jingles the Head Elf',''];
 const QUIPS_RIGHT = ['Nice! Santa saw that.','Gold star for you.','Look at you, all Nice.','Somebody\'s getting presents.'];
 const QUIPS_WRONG = ['Oof. Santa saw that too.','That\'s a lump-of-coal answer.','The elves are taking notes.','Bold. Wrong, but bold.'];
 
 /* ---------------- UTIL ---------------- */
+function mixHex(a,b,t){ const pa=parseInt(a.slice(1),16), pb=parseInt(b.slice(1),16); const ch=k=>Math.round(((pa>>k)&255)*(1-t)+((pb>>k)&255)*t); return '#'+[16,8,0].map(k=>ch(k).toString(16).padStart(2,'0')).join(''); }
+function initials(n){ const w=String(n||'').replace(/[^\p{L}\p{N} ]/gu,'').trim().split(/\s+/).filter(Boolean); return ((w[0]||'?')[0]+(w[1]?w[1][0]:'')).toUpperCase(); }
+function av(p, cls=''){
+  const k=EMOJIS.indexOf(p.emoji), i=k<0?0:k, ini=initials(p.name);
+  return `<svg class="av ${cls}" viewBox="0 0 40 46" aria-hidden="true"><rect x="15" y="1" width="10" height="7" rx="2" fill="url(#hpcap)"/><circle cx="20" cy="26" r="19" fill="url(#hpg${i})"/><circle cx="20" cy="26" r="18.5" fill="none" stroke="#fff" stroke-opacity=".35"/><ellipse cx="13" cy="17" rx="7" ry="4" fill="#fff" opacity=".55" transform="rotate(-35 13 17)"/><text x="20" y="31.5" text-anchor="middle" font-family="Sora,system-ui,sans-serif" font-weight="800" font-size="${ini.length>1?13:16}" fill="#fff" stroke="rgba(0,0,0,.28)" stroke-width="1.4" paint-order="stroke">${esc(ini)}</text></svg>`;
+}
+function injectOrnamentDefs(){
+  document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${ORN_COLS.map((c,i)=>`<radialGradient id="hpg${i}" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="${mixHex(c,'#ffffff',.6)}"/><stop offset=".42" stop-color="${c}"/><stop offset="1" stop-color="${mixHex(c,'#000000',.5)}"/></radialGradient>`).join('')}<linearGradient id="hpcap" x1="0" x2="1"><stop offset="0" stop-color="#9c7020"/><stop offset=".5" stop-color="#ffe7a3"/><stop offset="1" stop-color="#9c7020"/></linearGradient></defs></svg>`);
+}
 const $ = s => document.querySelector(s);
 const app = $('#app');
+const SOLO = /*__SOLO__*/false; // practice build: big screen + phone side by side, no internet needed
+const proot = () => SOLO ? $('#phoneapp') : app;
 const params = new URLSearchParams(location.search);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rnd = n => Math.floor(Math.random()*n);
 const pick = a => a[rnd(a.length)];
 const shuffle = a => { a=[...a]; for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]} return a; };
-const sleepRaw = ms => new Promise(r=>setTimeout(r,ms));
+const sleepRaw = ms => new Promise((r,j)=>setTimeout(()=> (typeof H!=='undefined' && H.aborted) ? j(new Error('abort')) : r(), ms));
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
-function peerOptions(){
-  // Optional self-hosted signaling server: ?peerhost=..&peerport=..&peerpath=..&peersecure=0
+// ---- Connection setup: relay (TURN) servers so cellular phones can reach the host ----
+const OPENRELAY = { host:'staticauth.openrelay.metered.ca', secret:'openrelayprojectsecret' };
+async function openRelayServer(){
+  // Open Relay "static auth": a time-limited login signed with the project's public secret (standard TURN REST format)
+  const user = (Math.floor(Date.now()/1000) + 24*3600) + ':holidayparty';
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey('raw', enc.encode(OPENRELAY.secret), {name:'HMAC', hash:'SHA-1'}, false, ['sign']);
+  const sig = new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode(user)));
+  const credential = btoa(String.fromCharCode(...sig));
+  const h = OPENRELAY.host;
+  return { urls:[`turn:${h}:80`, `turn:${h}:80?transport=tcp`, `turn:${h}:443`, `turn:${h}:443?transport=tcp`, `turns:${h}:443?transport=tcp`], username:user, credential };
+}
+async function iceServers(){
+  const list = [{urls:['stun:stun.l.google.com:19302','stun:stun.relay.metered.ca:80']}];
+  if(CONFIG.TURN && CONFIG.TURN.urls && CONFIG.TURN.urls.length) list.push({urls:CONFIG.TURN.urls, username:CONFIG.TURN.username, credential:CONFIG.TURN.credential});
+  if(params.get('turnurl')) list.push({urls:params.get('turnurl').split(','), username:params.get('turnuser')||'', credential:params.get('turnpass')||''});
+  if(params.get('noopenrelay')!=='1'){ try{ list.push(await openRelayServer()); }catch(e){ console.warn('Open Relay login failed', e); } }
+  return list;
+}
+async function peerOptions(forceRelay){
+  const config = { iceServers: await iceServers() };
+  if(forceRelay || params.get('relay')==='1') config.iceTransportPolicy = 'relay';
+  const base = {debug:1, config};
+  // Optional self-hosted signaling server (used for testing): ?peerhost=..&peerport=..&peerpath=..&peersecure=0
   const h = params.get('peerhost');
-  if(!h) return {debug:1};
-  return {host:h, port:+(params.get('peerport')||443), path:params.get('peerpath')||'/', secure:params.get('peersecure')!=='0', debug:1};
+  if(!h) return base;
+  return {...base, host:h, port:+(params.get('peerport')||443), path:params.get('peerpath')||'/', secure:params.get('peersecure')!=='0'};
 }
 function passthroughParams(){
   const keep = ['peerhost','peerport','peerpath','peersecure'];
@@ -2640,15 +2784,15 @@ function newCode(){ const L='BCDFGHJKLMNPQRSTVWXZ'; return Array.from({length:4}
 
 function startHost(){
   document.title = 'Holiday Party — Host';
-  app.innerHTML = `<div class="host"><div class="hbar"><div class="logo display">Holiday Party<small>Naughty or Nice Trivia</small></div><div id="hchips" style="display:flex;gap:1vw;align-items:center"></div></div><div class="stage" id="stage"></div><div class="foot" id="foot"></div></div>`;
-  openPeer();
+  (SOLO ? $('#hostapp') : app).innerHTML = `<div class="host"><div class="hbar"><div class="logo display">Holiday Party<small>Naughty or Nice Trivia</small></div><div id="hchips" style="display:flex;gap:1vw;align-items:center"></div></div><div class="stage" id="stage"></div><div class="foot" id="foot"></div></div>`;
+  if(!SOLO) openPeer();
   addEventListener('keydown', e=>{ if((e.key===' '||e.key==='n'||e.key==='N') && e.target.tagName!=='INPUT'){ e.preventDefault(); doSkip(); }});
-  renderLobby();
+  SOLO ? renderSoloMenu() : renderLobby();
 }
-function openPeer(){
+async function openPeer(){
   H.code = params.get('room')?.toUpperCase() && params.has('host') ? params.get('room').toUpperCase() : newCode();
   setStatus('Connecting to the North Pole…');
-  const peer = new Peer(CONFIG.ID_PREFIX + H.code, peerOptions());
+  const peer = new Peer(CONFIG.ID_PREFIX + H.code, await peerOptions());
   H.peer = peer;
   peer.on('open', ()=>{ setStatus(''); if(H.phase==='lobby') renderLobby(); renderChips(); });
   peer.on('connection', conn => setupConn(conn));
@@ -2687,7 +2831,7 @@ function handleJoin(conn, m){
     if(m.name && H.phase==='lobby'){ p.name = cleanName(m.name, p); p.emoji = EMOJIS.includes(m.emoji)?m.emoji:p.emoji; }
   } else {
     if(H.players.size >= CONFIG.MAX_PLAYERS){ conn.send({t:'error',msg:`This party is full (${CONFIG.MAX_PLAYERS} players max).`}); setTimeout(()=>conn.close(),500); return null; }
-    p = {pid, conn, connected:true, bot:false, name:'', emoji: EMOJIS.includes(m.emoji)?m.emoji:pick(EMOJIS),
+    p = {pid, conn, connected:true, bot:false, name:'', emoji: EMOJIS.includes(m.emoji)?m.emoji:pick(EMOJIS.slice(0,11)),
          score:0, status:'nice', pos:0, view:null, late:false};
     p.name = cleanName(m.name, p);
     if(H.started){ p.status='naughty'; p.late=true; }
@@ -2701,8 +2845,9 @@ function handleJoin(conn, m){
   return p;
 }
 function lobbyWaitView(p){
+  if(SOLO) return {title:'Ready to practise',msg:'Pick a mini-game on the big screen. You play here; the test elves play with you.',em:'🧝',tone:'nice'};
   if(H.started && p.late) return {title:'You made it!',msg:'You arrived late, so the elves put you on the Naughty List. You can still win the Sleigh Race at the end!',em:'😈',tone:'naughty'};
-  return {title:'You\'re in!',msg:'Find your name on the big screen. The game starts soon.',em:p.emoji,tone:'nice'};
+  return {title:'You\'re in!',msg:'Find your name on the big screen. The game starts soon.',em:av(p),tone:'nice'};
 }
 function cleanName(n, self){
   let s = String(n||'').replace(/\s+/g,' ').trim().slice(0,14) || 'Elf';
@@ -2737,11 +2882,11 @@ function endCollect(){ const c=C; C=null; return c; }
 
 /* ---- timing (Space / N or the button skips) ---- */
 function doSkip(){ if(H.skip){ const f=H.skip; H.skip=null; f(); } }
-function pause(sec){ return new Promise(res=>{ let done=false; const fin=()=>{ if(done) return; done=true; clearTimeout(t); H.skip=null; res(); }; const t=setTimeout(fin, sec*1000); H.skip=fin; }); }
+function pause(sec){ return new Promise((res,rej)=>{ let done=false; const fin=()=>{ if(done) return; done=true; clearTimeout(t); H.skip=null; H.aborted?rej(new Error('abort')):res(); }; const t=setTimeout(fin, sec*1000); H.skip=fin; }); }
 function countdown(sec){
-  return new Promise(res=>{
+  return new Promise((res,rej)=>{
     const t0=Date.now(); let done=false;
-    const fin=()=>{ if(done) return; done=true; clearInterval(iv); H.skip=null; res(); };
+    const fin=()=>{ if(done) return; done=true; clearInterval(iv); H.skip=null; H.aborted?rej(new Error('abort')):res(); };
     H.skip = fin;
     const iv=setInterval(()=>{
       const left = Math.max(0, sec - (Date.now()-t0)/1000);
@@ -2757,7 +2902,7 @@ const timerHTML = sec => `<div style="display:flex;gap:1vw;align-items:center"><
 function stage(html){ $('#stage').innerHTML = html; }
 function foot(html){ $('#foot').innerHTML = html; }
 function gameFoot(line){
-  foot(`<div class="elf"><span class="face">${ELF[1]}</span><span>${esc(line||'')}</span></div><button class="btn ghost small" onclick="doSkip()">Skip ▸ <span style="opacity:.6">(Space)</span></button>`);
+  foot(`<div class="elf"><span class="face">${ELF[1]}</span><span>${esc(line||'')}</span></div><div style="display:flex;gap:1vw"><button class="btn ghost small" id="endbtn" onclick="endGame(this)">End game</button><button class="btn ghost small" onclick="doSkip()">Skip ▸ <span style="opacity:.6">(Space)</span></button></div>`);
 }
 
 /* ---- player tiles ---- */
@@ -2767,7 +2912,7 @@ function tileHTML(p, extra=''){
   if(!p.connected && !p.bot) cls.push('off');
   if(C && C.who.has(p.pid) && C.got.has(p.pid) && (!C.update || C.got.get(p.pid).done)) cls.push('done');
   if(H.cur.risk && H.cur.risk.has(p.pid)) cls.push('risk');
-  return `<div class="${cls.join(' ')}" data-pid="${esc(p.pid)}"><span class="em">${p.emoji}</span><span class="nm">${esc(p.name)}</span>${p.status==='naughty'?'<span class="tag">naughty</span>':''}${extra}</div>`;
+  return `<div class="${cls.join(' ')}" data-pid="${esc(p.pid)}"><span class="em">${av(p)}</span><span class="nm">${esc(p.name)}</span>${p.status==='naughty'?'<span class="tag">naughty</span>':''}${extra}</div>`;
 }
 function tilesHTML(list){ return `<div class="grid" id="tiles">${list.map(p=>tileHTML(p)).join('')}</div>`; }
 function refreshTiles(){
@@ -2805,12 +2950,28 @@ function renderLobby(){
         <label>Questions <select id="setq" onchange="H.settings.questions=+this.value">${[5,6,8,10,12,15].map(n=>`<option ${n==H.settings.questions?'selected':''}>${n}</option>`).join('')}</select></label>
         <label>Seconds per question <select id="sett" onchange="H.settings.qTime=+this.value">${[15,20,25,30,40].map(n=>`<option ${n==H.settings.qTime?'selected':''}>${n}</option>`).join('')}</select></label>
         <button class="btn ghost small" onclick="addBots(3)">+3 test elves</button>
+        <button class="btn ghost small" id="relaybtn" onclick="testRelay()">${H.relayMsg||'Test cellular connection'}</button>
       </div>
+      <div class="settings"><span>Try a mini-game:</span>${Object.entries(GAMES).map(([k,g])=>`<button class="btn ghost small" ${list.length?'':'disabled'} onclick="practice('${k}')">${g.em} ${esc(g.name)}</button>`).join('')}</div>
       <button class="btn" id="startbtn" ${list.length?'':'disabled'} onclick="runGame()">Start the party ▸</button>
     </div>
   </div>`);
   if(focus==='joinurl'){ const i=$('#joinurl'); if(i){ i.focus(); i.setSelectionRange(i.value.length,i.value.length); } }
   foot(`<div class="elf"><span class="face">${ELF[1]}</span><span>Live-streaming? Add a few seconds per question to cover stream delay.</span></div><span></span>`);
+}
+// Simulates a phone that can ONLY connect through the relay (like most cellular networks).
+async function testRelay(){
+  if(!H.peer || !H.peer.open) return;
+  H.relayMsg='Testing… (up to 20s)'; renderLobby();
+  const done = msg => { H.relayMsg = msg; try{ tp.destroy(); }catch(e){} if(H.phase==='lobby') renderLobby(); };
+  let tp, settled=false;
+  const fin = msg => { if(settled) return; settled=true; clearTimeout(to); done(msg); };
+  const to = setTimeout(()=>fin('❌ Relay failed. Cellular phones may not connect'), 20000);
+  try{
+    tp = new Peer(await peerOptions(true));
+    tp.on('open', ()=>{ const c = tp.connect(CONFIG.ID_PREFIX + H.code, {reliable:true, metadata:{probe:1}}); c.on('open', ()=>fin('✅ Relay works. Cellular phones can connect')); });
+    tp.on('error', e=>fin('❌ Relay test error: '+e.type));
+  }catch(e){ fin('❌ Relay test error'); }
 }
 function saveJoin(){
   let v=($('#joinurl').value||'').trim();
@@ -2822,10 +2983,10 @@ function addBots(n){
   const names=['Sprinkles','Tinsel','Pudding','Snowflake','Gumdrop','Nutmeg','Pepper','Holly','Buttons','Cocoa','Ginger','Marzipan'];
   for(let i=0;i<n && H.players.size<CONFIG.MAX_PLAYERS;i++){
     const pid='bot'+(++H.botN);
-    const p={pid,conn:null,connected:true,bot:true,name:'',emoji:pick(EMOJIS),score:0,status:H.started?'naughty':'nice',pos:0,view:null,late:H.started};
+    const p={pid,conn:null,connected:true,bot:true,name:'',emoji:pick(EMOJIS.slice(0,11)),score:0,status:H.started?'naughty':'nice',pos:0,view:null,late:H.started};
     p.name=cleanName('🤖'+names[(H.botN-1)%names.length], p); H.players.set(pid,p);
   }
-  renderLobby();
+  SOLO ? renderSoloMenu() : renderLobby();
 }
 
 /* ---------------- BOTS (test elves) ---------------- */
@@ -2835,8 +2996,9 @@ function botPlay(p, v, d){
     if(d.act==='answer') act('answer', Math.random()<.6 ? H.cur.ans : rnd(d.options.length));
     else act(d.act, rnd(d.options.length));
   } else if(v==='memory'){ act('memory', Math.random()<.65 ? H.cur.seq : H.cur.seq.map(()=>rnd(4)), 3000+rnd(5000)); }
+  else if(v==='cards'){ act('swap', d.cards.map((x,i)=>i).filter(i=>bjVal(d.cards[i])<7)); }
   else if(v==='math'){ act('math', Math.random()<.7 ? H.cur.mathAns : H.cur.mathAns+1); }
-  else if(v==='final'){ act('final', H.cur.final.map(o=> Math.random()<.72 ? o.ok : !o.ok)); }
+  else if(v==='final'){ act('final', d.idx.map(i=>{ const o=H.cur.final[i]; return Math.random()<.72 ? o.ok : !o.ok; })); }
 }
 
 /* ---------------- GAME FLOW ---------------- */
@@ -2845,11 +3007,16 @@ async function runGame(){
   H.started=true; H.phase='game';
   players().forEach(p=>{ p.score=0; p.status='nice'; p.pos=0; p.late=false; });
   renderChips();
-  await intro();
-  const qs = pickQuestions(H.settings.questions);
-  for(let i=0;i<qs.length;i++){ await triviaRound(qs[i], i, qs.length); }
-  await finalRace();
-  await gameOver();
+  try{
+    await intro();
+    const qs = pickQuestions(H.settings.questions);
+    for(let i=0;i<qs.length;i++){ await triviaRound(qs[i], i, qs.length); }
+    await finalRace();
+    await gameOver();
+  }catch(e){
+    if(!H.aborted) throw e;
+    H.aborted=false; playAgain();
+  }
 }
 function pickQuestions(n){
   let pool = TRIVIA.filter((q,i)=>!H.usedQ.has(i)).map(q=>q);
@@ -2899,13 +3066,13 @@ async function triviaRound(q, i, total){
     else if(p.status==='nice') view(p,'wait',{title:'Wrong!',msg:'Uh oh… you\'re headed to the Naughty Room.',em:'😬',tone:'naughty'});
     else view(p,'wait',{title:'Not quite',msg:'You\'re already on the Naughty List, but cookies still count.',em:'🍪',tone:'naughty'});
   });
-  const answeredBy = k => all.filter(p=>c.got.get(p.pid)?.v===k).map(p=>p.emoji).join('');
+  const answeredBy = k => all.filter(p=>c.got.get(p.pid)?.v===k).map(p=>av(p)).join('');
   stage(`<div class="qhead"><div class="qcat">Question ${i+1} of ${total} · ${esc(q.c)}</div></div>
     <div class="qtext">${esc(q.q)}</div>
     <div class="opts">${q.o.map((o,k)=>`<div class="opt o${k} ${k===q.a?'right':'dim'}"><span class="k">${k===q.a?'✓':'ABCD'[k]}</span>${esc(o)}<span class="who">${answeredBy(k)}</span></div>`).join('')}</div>
     <div class="center" style="display:flex;flex-direction:column;gap:1.4vh;margin-top:1vh">
-      ${right.length?`<div class="namelist good">${right.map(p=>`<span>${p.emoji} ${esc(p.name)}</span>`).join('')}</div>`:''}
-      ${risk.length?`<div class="sub"><span class="red">Off to the Naughty Room:</span></div><div class="namelist bad">${risk.map(p=>`<span>${p.emoji} ${esc(p.name)}</span>`).join('')}</div>`:(nice().length?'<div class="sub mint">Everyone on the Nice List survived this one!</div>':'')}
+      ${right.length?`<div class="namelist good">${right.map(p=>`<span>${av(p)} ${esc(p.name)}</span>`).join('')}</div>`:''}
+      ${risk.length?`<div class="sub"><span class="red">Off to the Naughty Room:</span></div><div class="namelist bad">${risk.map(p=>`<span>${av(p)} ${esc(p.name)}</span>`).join('')}</div>`:(nice().length?'<div class="sub mint">Everyone on the Nice List survived this one!</div>':'')}
     </div>`);
   gameFoot(right.length===all.length?'Everybody got it. Suspicious.':pick(risk.length?QUIPS_WRONG:QUIPS_RIGHT));
   await pause(risk.length?6:5);
@@ -2918,15 +3085,31 @@ const GAMES = {
   memory:{name:'Elf Memory', em:'🧠', rules:'Watch the ornaments flash on the big screen, then tap them in the same order. One mistake and you\'re Naughty.', play:gameMemory},
   greed:{name:'The Greedy Elf', em:'🍬', rules:'Grab candy canes (1 to 10). Santa has a secret limit. Take more than that and you\'re Naughty. Stay under and keep them as cookies.', play:gameGreed},
   math:{name:'Present Math', em:'🎁', rules:'The elves need a quick count. Solve it before the timer runs out. Wrong answer and you\'re Naughty.', play:gameMath},
-  sleigh:{name:'Pick a Sleigh', em:'🛷', rules:'Four sleighs are leaving. One is full of coal. Choose wisely… or luckily.', play:gameSleigh},
+  eggnog:{name:'Eggnog Chalices', em:'🥛', rules:'There\'s one more mug than players. The lowest scorers on the Nice List secretly add "way too much salt" to some mugs. Drink from a salty one and you\'re Naughty.', play:gameEggnog},
+  tree:{name:'Under the Tree', em:'🎄', rules:'A pile of presents sits under the tree. The lowest scorers on the Nice List secretly hide coal in some of them. Open a present. Find coal and you\'re Naughty.', play:gameTree},
+  blackjack:{name:'Jingles\' Blackjack', em:'🃏', rules:'Two cards and one chance to swap either or both. Jingles the Head Elf deals. Get closer to 21 than the dealer without going over, or you\'re Naughty. Ties go to the dealer.', play:gameBlackjack},
 };
 function nextGame(){
   if(!H.bag.length) H.bag = shuffle(Object.keys(GAMES));
   let k = H.bag.shift(); if(k===H.lastGame && H.bag.length){ H.bag.push(k); k=H.bag.shift(); }
   H.lastGame=k; return k;
 }
-async function naughtyRoom(risk){
-  const key = nextGame(), g = GAMES[key];
+async function practice(key){
+  if(H.started || !H.players.size) return;
+  H.started=true; H.phase='game'; renderChips();
+  players().forEach(p=>{ p.status='nice'; });
+  const humans = players().filter(p=>!p.bot), bots = players().filter(p=>p.bot);
+  // Cookie Jars needs some Nice players to hide coal: bots do that when real players are practising.
+  const risk = (['jars','eggnog','tree'].includes(key) && humans.length && bots.length) ? humans : players();
+  try{
+    await naughtyRoom(risk, key);
+    stage(`<div class="stage center"><div class="big display">Practice over!</div><div class="sub">Back to the lobby…</div></div>`);
+    await pause(3);
+  }catch(e){ if(!H.aborted) throw e; H.aborted=false; }
+  playAgain();
+}
+async function naughtyRoom(risk, forced){
+  const key = forced || nextGame(), g = GAMES[key];
   const safe = nice().filter(p=>!risk.includes(p));
   H.cur.risk = new Set(risk.map(p=>p.pid));
   risk.forEach(p=>view(p,'wait',{title:'Naughty Room!',msg:`${g.name}: ${g.rules}`,em:g.em,tone:'naughty'}));
@@ -2935,7 +3118,7 @@ async function naughtyRoom(risk){
     <div class="label red" style="font-size:2.4vh">Welcome to the Naughty Room</div>
     <div class="huge display">${g.em} ${esc(g.name)}</div>
     <div class="sub" style="font-size:3.2vh">${esc(g.rules)}</div>
-    <div class="namelist bad" style="margin-top:2vh">${risk.map(p=>`<span>${p.emoji} ${esc(p.name)}</span>`).join('')}</div>
+    <div class="namelist bad" style="margin-top:2vh">${risk.map(p=>`<span>${av(p)} ${esc(p.name)}</span>`).join('')}</div>
   </div>`);
   gameFoot('Don\'t worry. It\'s only your reputation on the line.');
   await pause(8);
@@ -2947,7 +3130,7 @@ async function naughtyRoom(risk){
   H.cur.risk=null;
   const everyone = nice().length===0;
   stage(`<div class="stage center">
-    ${losers.length ? `<div class="list-scroll"><h3>The Naughty List</h3>${losers.map(p=>`<div class="ln pop">${p.emoji} ${esc(p.name)}</div>`).join('')}</div>`
+    ${losers.length ? `<div class="list-scroll"><h3>The Naughty List</h3>${losers.map(p=>`<div class="ln pop">${av(p)} ${esc(p.name)}</div>`).join('')}</div>`
       : `<div class="huge display mint">Nobody's Naughty!</div><div class="sub">Santa is pleasantly surprised.</div>`}
     ${survivors.length && losers.length?`<div class="sub" style="margin-top:2vh">Survived: <span class="mint">${survivors.map(p=>esc(p.name)).join(', ')}</span></div>`:''}
     ${everyone?`<div class="sub red" style="margin-top:2vh">Everyone is on the Naughty List. Santa isn't mad, just disappointed.</div>`:''}
@@ -2984,7 +3167,7 @@ async function gameJars(risk, safe){
   await countdown(15);
   const c=endCollect(); const choice=new Map();
   risk.forEach(p=>{ const g=c.got.get(p.pid); choice.set(p.pid, g && g.v>=0 && g.v<n ? g.v : rnd(n)); });
-  stage(`<div class="stage center"><div class="big display">Open the jars!</div>${jarsRow(i=>risk.filter(p=>choice.get(p.pid)===i).map(p=>`${p.emoji} ${esc(p.name)}`).join('<br>'))}</div>`);
+  stage(`<div class="stage center"><div class="big display">Open the jars!</div>${jarsRow(i=>risk.filter(p=>choice.get(p.pid)===i).map(p=>`${av(p)} ${esc(p.name)}`).join('<br>'))}</div>`);
   gameFoot('Drumroll please…');
   await sleepRaw(1200);
   for(let i=0;i<n;i++){ const el=$('#jar'+i); if(el){ el.classList.toggle('coal',coal.has(i)); el.querySelector('.pot').textContent = coal.has(i)?'🪨':'🍪'; } await sleepRaw(250); }
@@ -3008,7 +3191,7 @@ async function gameMemory(risk){
   const c=endCollect();
   const ok = p => { const g=c.got.get(p.pid); return g && Array.isArray(g.v) && g.v.length===len && g.v.every((x,i)=>x===seq[i]); };
   stage(`<div class="stage center"><div class="big display">The order was…</div><div class="seq small">${seq.map(s=>ORN[s]).join(' ')}</div>
-    <div class="namelist" style="margin-top:2vh">${risk.map(p=>`<span style="border-color:${ok(p)?'var(--mint)':'var(--naughty)'}">${ok(p)?'✅':'❌'} ${p.emoji} ${esc(p.name)}</span>`).join('')}</div></div>`);
+    <div class="namelist" style="margin-top:2vh">${risk.map(p=>`<span style="border-color:${ok(p)?'var(--mint)':'var(--naughty)'}">${ok(p)?'✅':'❌'} ${av(p)} ${esc(p.name)}</span>`).join('')}</div></div>`);
   await pause(5);
   return risk.filter(p=>!ok(p));
 }
@@ -3026,7 +3209,7 @@ async function gameGreed(risk){
   const losers = risk.filter(p=>took.get(p.pid)>limit);
   risk.filter(p=>!losers.includes(p)).forEach(p=>p.score += took.get(p.pid)*25);
   stage(`<div class="stage center"><div class="big display">Santa's limit was <span class="gold">${limit}</span></div>
-    <div class="namelist" style="margin-top:2vh">${risk.map(p=>`<span style="border-color:${took.get(p.pid)>limit?'var(--naughty)':'var(--mint)'}">${p.emoji} ${esc(p.name)}: ${took.get(p.pid)} 🍬</span>`).join('')}</div></div>`);
+    <div class="namelist" style="margin-top:2vh">${risk.map(p=>`<span style="border-color:${took.get(p.pid)>limit?'var(--naughty)':'var(--mint)'}">${av(p)} ${esc(p.name)}: ${took.get(p.pid)} 🍬</span>`).join('')}</div></div>`);
   gameFoot(losers.length?'Greed is a lump of coal, my friends.':'Restraint! How very Nice.');
   await pause(5);
   return losers;
@@ -3039,40 +3222,168 @@ async function gameMath(risk){
   collect('math', risk);
   risk.forEach(p=>view(p,'math',{prompt:words, eq:`${a} × ${b} ${plus?'+':'−'} ${c0}`}));
   riskWait(risk,'Solve it in your head along with them!');
-  stage(`<div class="stage center"><div class="big display">🎁 Present Math</div><div class="qtext">${esc(words)}</div><div class="huge gold" style="font-family:Nunito">${a} × ${b} ${plus?'+':'−'} ${c0} = ?</div><div style="width:60vw">${timerHTML(20)}</div>${onlyTiles(risk)}</div>`);
+  stage(`<div class="stage center"><div class="big display">🎁 Present Math</div><div class="qtext">${esc(words)}</div><div class="huge gold" style="font-family:Plus Jakarta Sans">${a} × ${b} ${plus?'+':'−'} ${c0} = ?</div><div style="width:60vw">${timerHTML(20)}</div>${onlyTiles(risk)}</div>`);
   gameFoot('No calculators. Santa is watching.');
   await countdown(20);
   const c=endCollect();
   const ok = p => { const g=c.got.get(p.pid); return g && +g.v===ans; };
   stage(`<div class="stage center"><div class="big display">The answer is <span class="gold">${ans}</span></div>
-    <div class="namelist" style="margin-top:2vh">${risk.map(p=>{const g=c.got.get(p.pid);return `<span style="border-color:${ok(p)?'var(--mint)':'var(--naughty)'}">${ok(p)?'✅':'❌'} ${p.emoji} ${esc(p.name)}: ${g?esc(g.v):'—'}</span>`}).join('')}</div></div>`);
+    <div class="namelist" style="margin-top:2vh">${risk.map(p=>{const g=c.got.get(p.pid);return `<span style="border-color:${ok(p)?'var(--mint)':'var(--naughty)'}">${ok(p)?'✅':'❌'} ${av(p)} ${esc(p.name)}: ${g?esc(g.v):'—'}</span>`}).join('')}</div></div>`);
   await pause(5);
   return risk.filter(p=>!ok(p));
 }
 
-async function gameSleigh(risk){
-  const bad = rnd(4); const labels=['🛷 1','🛷 2','🛷 3','🛷 4'];
-  collect('sleigh', risk);
-  risk.forEach(p=>view(p,'pick',{title:'Pick a sleigh',prompt:'One of these is full of coal.',options:labels,act:'sleigh',cols:2,center:true}));
-  riskWait(risk,'The Naughty Room players are boarding their sleighs.');
-  const row = inner => `<div class="jars">${labels.map((l,i)=>`<div class="jar" id="sl${i}"><div class="pot">🛷</div><div class="num">${i+1}</div><div class="ppl">${inner?inner(i):''}</div></div>`).join('')}</div>`;
-  stage(`<div class="stage center"><div class="big display">Pick a sleigh!</div>${row()}<div style="width:60vw">${timerHTML(15)}</div>${onlyTiles(risk)}</div>`);
-  gameFoot('Choose on your phone.');
+
+/* ---- Eggnog Chalices ---- */
+const MUGS=[{n:'Candy Cane',dot:'🤍',col:'#f6f4ee',dec:'stripes'},{n:'Evergreen',dot:'🟢',col:'#2fa36b',dec:'flake'},{n:'Frosty Blue',dot:'🔵',col:'#2f8fdd',dec:'dots'},{n:'Golden Bell',dot:'🟡',col:'#f4c95d',dec:'band'},
+  {n:'Sugarplum',dot:'🟣',col:'#8e5bd6',dec:'dots'},{n:'Rudolph Red',dot:'🔴',col:'#d7263d',dec:'flake'},{n:'Peppermint',dot:'🩷',col:'#ff8fab',dec:'stripes'},{n:'Coal Black',dot:'⚫',col:'#2a2a33',dec:'band'}];
+function mugSVG(i, salted){
+  const m=MUGS[i%MUGS.length]; const light=['#f6f4ee','#f4c95d','#ff8fab'].includes(m.col); const deco=light?'#d7263d':'#ffffff';
+  let d='';
+  if(m.dec==='stripes') d=[0,1,2,3].map(k=>`<rect x="12" y="${38+k*15}" width="62" height="6" fill="${deco}" opacity=".85"/>`).join('');
+  if(m.dec==='dots') d=[[24,45],[48,52],[64,40],[30,72],[56,78],[40,92]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="${deco}" opacity=".8"/>`).join('');
+  if(m.dec==='flake') d=`<text x="43" y="78" font-size="34" text-anchor="middle" fill="${deco}">❄</text>`;
+  if(m.dec==='band') d=`<rect x="12" y="52" width="62" height="16" fill="${light?'#a3172b':'#f4c95d'}"/><text x="43" y="66" font-size="13" text-anchor="middle" fill="${light?'#fff':'#2a2a33'}">★</text>`;
+  const top = salted ? `<ellipse cx="43" cy="26" rx="31" ry="7" fill="#ffffff"/><path d="M22 26 Q43 4 64 26" fill="#ffffff" stroke="#ddd"/>` : `<ellipse cx="43" cy="26" rx="31" ry="7" fill="#f3e6c4"/><ellipse cx="38" cy="25" rx="10" ry="2.5" fill="#fff8e6"/>`;
+  return `<svg viewBox="0 0 100 110" class="mugsvg"><path d="M74 42 q22 0 22 22 q0 22 -22 22" fill="none" stroke="${m.col}" stroke-width="9"/><rect x="10" y="24" width="66" height="80" rx="12" fill="${m.col}" stroke="#0004" stroke-width="2"/>${d}${top}</svg>`;
+}
+async function gameEggnog(risk, safe){
+  const n = Math.min(8, Math.max(3, risk.length+1));
+  const labels = MUGS.slice(0,n).map((m,i)=>`${m.dot} ${i+1} · ${m.n}`);
+  const salted = new Map(); // mug index -> names of who salted it
+  const k = risk.length>=4 ? 3 : 2;
+  const sabs = shuffle(safe).sort((a,b)=>a.score-b.score).slice(0, Math.min(safe.length, k));
+  const mugRow = (inner, reveal) => `<div class="jars">${labels.map((l,i)=>`<div class="jar" id="mug${i}"><div class="pot mug">${mugSVG(i, reveal && salted.has(i))}</div><div class="num">${i+1}</div><div class="ppl">${inner?inner(i):''}</div></div>`).join('')}</div>`;
+  if(sabs.length){
+    collect('salt', sabs);
+    sabs.forEach(p=>view(p,'pick',{title:'Add "way too much salt"',prompt:'You\'re one of the lowest scorers, so you get revenge. Pick one mug to ruin.',options:labels,act:'salt',cols:2}));
+    risk.forEach(p=>view(p,'wait',{title:'Uh oh',msg:'Someone is adding "way too much salt" to the eggnog…',em:'🧂',tone:'naughty'}));
+    players().filter(p=>!risk.includes(p)&&!sabs.includes(p)).forEach(p=>view(p,'wait',{title:'Watch the screen',msg:'The lowest scorers are salting the eggnog.',em:'👀'}));
+    stage(`<div class="stage center"><div class="big display">Revenge of the low scorers</div>
+      <div class="sub">${sabs.map(p=>`${av(p)} ${esc(p.name)}`).join(', ')} ${sabs.length>1?'are':'is'} adding "way too much salt" to the eggnog…</div>${mugRow()}<div style="width:60vw">${timerHTML(12)}</div>${onlyTiles(sabs)}</div>`);
+    gameFoot('Salters: pick a mug on your phone. Be generous with the salt.');
+    await countdown(12);
+    const c=endCollect();
+    sabs.forEach(p=>{ const g=c.got.get(p.pid); const i = g && g.v>=0 && g.v<n ? g.v : rnd(n); if(!salted.has(i)) salted.set(i,[]); salted.get(i).push(p.name); });
+  } else {
+    const sn = Math.max(1, Math.round(n/4));
+    while(salted.size<sn) salted.set(rnd(n),['Santa']);
+  }
+  collect('mug', risk);
+  risk.forEach(p=>view(p,'pick',{title:'Pick a mug of eggnog',prompt:'Most are delicious. Some are very, very salty.',options:labels,act:'mug',cols:2}));
+  riskWait(risk,'The Naughty Room players are choosing their eggnog.');
+  stage(`<div class="stage center"><div class="big display">Choose your eggnog</div><div class="sub">${salted.size} ${salted.size===1?'mug has':'mugs have'} way too much salt.</div>${mugRow()}<div style="width:60vw">${timerHTML(15)}</div>${onlyTiles(risk)}</div>`);
+  gameFoot('Pick a mug on your phone. Sip responsibly.');
   await countdown(15);
   const c=endCollect(); const ch=new Map();
-  risk.forEach(p=>{ const g=c.got.get(p.pid); ch.set(p.pid, g && g.v>=0&&g.v<4 ? g.v : rnd(4)); });
-  stage(`<div class="stage center"><div class="big display">And the coal sleigh is…</div>${row(i=>risk.filter(p=>ch.get(p.pid)===i).map(p=>`${p.emoji} ${esc(p.name)}`).join('<br>'))}</div>`);
-  await sleepRaw(1800);
-  const el=$('#sl'+bad); if(el){ el.classList.add('coal'); el.querySelector('.pot').textContent='🪨'; }
-  await pause(4);
-  return risk.filter(p=>ch.get(p.pid)===bad);
+  risk.forEach(p=>{ const g=c.got.get(p.pid); ch.set(p.pid, g && g.v>=0 && g.v<n ? g.v : rnd(n)); });
+  stage(`<div class="stage center"><div class="big display">Bottoms up!</div>${mugRow(i=>risk.filter(p=>ch.get(p.pid)===i).map(p=>`${av(p)} ${esc(p.name)}`).join('<br>'))}</div>`);
+  gameFoot('Everybody drink…');
+  await sleepRaw(1500);
+  stage(`<div class="stage center"><div class="big display">Who got the salt?</div>${mugRow(i=>{
+      const who=risk.filter(p=>ch.get(p.pid)===i).map(p=>`${av(p)} ${esc(p.name)}`).join('<br>');
+      return (salted.has(i)?`<span class="red">🧂 Salted by ${esc(salted.get(i).join(' & '))}</span><br>`:'<span class="mint">Delicious</span><br>')+who; }, true)}</div>`);
+  gameFoot('That is a LOT of salt.');
+  await pause(5);
+  return risk.filter(p=>salted.has(ch.get(p.pid)));
 }
+
+/* ---- Under the Tree ---- */
+const GIFT_COLS=['#d7263d','#2fa36b','#2f8fdd','#f4c95d','#8e5bd6','#ff8fab','#f6f4ee','#e8a41c'];
+const TOYS=['🧸','🍬','🎮','🪀','🧦','🍫','🎨','🚂','⚽','📚','🎧','🪁'];
+function pickSaboteurs(safe, risk){ const k = risk.length>=4 ? 3 : 2; return shuffle(safe).sort((a,b)=>a.score-b.score).slice(0, Math.min(safe.length, k)); }
+async function gameTree(risk, safe){
+  const side = risk.length<=3 ? 3 : 4; const n = side*side;
+  const lab = i => 'ABCD'[Math.floor(i/side)] + (i%side+1);
+  const labels = Array.from({length:n},(_,i)=>`🎁 ${lab(i)}`);
+  const coal = new Map(); // cell -> names
+  const sabs = pickSaboteurs(safe, risk);
+  const grid = (inner, reveal) => `<div class="tree"><div class="treetop">🎄</div><div class="gifts" style="grid-template-columns:repeat(${side},1fr)">${Array.from({length:n},(_,i)=>{
+      const open = reveal && reveal.has(i);
+      return `<div class="gift ${open?(coal.has(i)?'coal':'safe'):''}" style="--g:${GIFT_COLS[i%GIFT_COLS.length]}"><span class="gl">${open?(coal.has(i)?'🪨':TOYS[i%TOYS.length]):lab(i)}</span>${inner?`<span class="gp">${inner(i)}</span>`:''}</div>`; }).join('')}</div></div>`;
+  if(sabs.length){
+    collect('hide', sabs);
+    sabs.forEach(p=>view(p,'pick',{title:'Hide a lump of coal',prompt:'You\'re one of the lowest scorers, so you get revenge. Pick a present to fill with coal.',options:labels,act:'hide',cols:side,center:true}));
+    risk.forEach(p=>view(p,'wait',{title:'Uh oh',msg:'Someone is hiding coal under the tree…',em:'🪨',tone:'naughty'}));
+    players().filter(p=>!risk.includes(p)&&!sabs.includes(p)).forEach(p=>view(p,'wait',{title:'Watch the screen',msg:'The lowest scorers are hiding coal in the presents.',em:'👀'}));
+    stage(`<div class="stage center"><div class="big display">Revenge of the low scorers</div>
+      <div class="sub">${sabs.map(p=>`${av(p)} ${esc(p.name)}`).join(', ')} ${sabs.length>1?'are':'is'} hiding coal in the presents…</div>${grid()}<div style="width:60vw">${timerHTML(12)}</div></div>`);
+    gameFoot('Coal-hiders: pick a present on your phone.');
+    await countdown(12);
+    const c=endCollect();
+    sabs.forEach(p=>{ const g=c.got.get(p.pid); const i = g && g.v>=0 && g.v<n ? g.v : rnd(n); if(!coal.has(i)) coal.set(i,[]); coal.get(i).push(p.name); });
+  } else { while(coal.size<2) coal.set(rnd(n),['Santa']); }
+  collect('present', risk);
+  risk.forEach(p=>view(p,'pick',{title:'Pick a present',prompt:`${coal.size} ${coal.size===1?'present has':'presents have'} coal inside. Choose carefully.`,options:labels,act:'present',cols:side,center:true}));
+  riskWait(risk,'The Naughty Room players are choosing a present.');
+  stage(`<div class="stage center"><div class="big display">Pick a present!</div><div class="sub">${coal.size} ${coal.size===1?'present has':'presents have'} coal inside.</div>${grid()}<div style="width:60vw">${timerHTML(15)}</div>${onlyTiles(risk)}</div>`);
+  gameFoot('Choose on your phone. No shaking the boxes.');
+  await countdown(15);
+  const c=endCollect(); const ch=new Map();
+  risk.forEach(p=>{ const g=c.got.get(p.pid); ch.set(p.pid, g && g.v>=0 && g.v<n ? g.v : rnd(n)); });
+  const who = i => risk.filter(p=>ch.get(p.pid)===i).map(p=>av(p)).join('');
+  const picked = new Set(ch.values());
+  stage(`<div class="stage center"><div class="big display">Unwrap!</div>${grid(who)}</div>`);
+  gameFoot('Rip, rip, rip…');
+  await sleepRaw(1500);
+  const all = new Set([...picked, ...coal.keys()]);
+  stage(`<div class="stage center"><div class="big display">What was inside?</div>${grid(i=>{ const w=who(i); return (coal.has(i)?`<b class="red">by ${esc(coal.get(i).join(' & '))}</b> `:'')+w; }, all)}</div>`);
+  gameFoot('Coal. Coal for the unlucky ones.');
+  await pause(5);
+  return risk.filter(p=>coal.has(ch.get(p.pid)));
+}
+
+/* ---- Jingles' Blackjack ---- */
+const SUITS=['♠','♥','♦','♣'], RANKS={11:'J',12:'Q',13:'K',14:'A'};
+const cardTxt = c => (RANKS[c.r]||c.r)+SUITS[c.s];
+const cardHTML = (c,cls='') => `<span class="card ${c.s===1||c.s===2?'red':''} ${cls}">${cardTxt(c)}</span>`;
+const backHTML = '<span class="card back"></span>';
+const bjVal = c => c.r===14 ? 11 : Math.min(10, c.r);
+function bjTotal(cards){ let t=cards.reduce((s,c)=>s+bjVal(c),0), aces=cards.filter(c=>c.r===14).length; while(t>21 && aces){ t-=10; aces--; } return t; }
+async function gameBlackjack(risk){
+  const decks = Math.max(1, Math.ceil((risk.length*4+8)/52));
+  const fresh = () => shuffle(Array.from({length:52*decks},(_,i)=>({r:2+(i%13), s:Math.floor(i/13)%4})));
+  let shoe = fresh(); const draw = () => { if(!shoe.length) shoe=fresh(); return shoe.pop(); };
+  const hands = new Map(); risk.forEach(p=>hands.set(p.pid,[draw(),draw()]));
+  const dealer = [draw(), draw()];
+  collect('swap', risk);
+  risk.forEach(p=>view(p,'cards',{cards:hands.get(p.pid), dealerUp:cardTxt(dealer[0])}));
+  riskWait(risk,'The Naughty Room players are playing blackjack against Jingles.');
+  const rows = (reveal, extra) => `<div class="pokerrows ${risk.length>6?'dense':''}">
+    <div class="prow santa"><span class="who">${ELF[1]} Jingles (dealer)</span><span>${reveal ? reveal.map(x=>cardHTML(x)).join('') : cardHTML(dealer[0])+backHTML}</span><span class="hand">${reveal?bjLabel(bjTotal(reveal)):''}</span></div>
+    ${risk.map(p=>extra?extra(p):`<div class="prow"><span class="who">${av(p)} ${esc(p.name)}</span><span>${backHTML+backHTML}</span></div>`).join('')}</div>`;
+  stage(`<div class="stage center"><div class="big display">🃏 Jingles' Blackjack</div>
+    <div class="sub">Swap one, both, or neither. Beat the dealer without going over 21. Ties go to Jingles.</div>
+    ${rows()}<div style="width:60vw">${timerHTML(20)}</div>${onlyTiles(risk)}</div>`);
+  gameFoot('Decide on your phone. One swap only.');
+  await countdown(20);
+  const c=endCollect();
+  const res = new Map();
+  risk.forEach(p=>{ const h=hands.get(p.pid); const g=c.got.get(p.pid);
+    const sw=new Set((g&&Array.isArray(g.v)?g.v:[]).filter(i=>i===0||i===1));
+    const fin=h.map((x,i)=>sw.has(i)?draw():x); res.set(p.pid,{cards:fin,total:bjTotal(fin),swapped:sw.size}); });
+  risk.forEach(p=>{ const r=res.get(p.pid); view(p,'wait',{title:r.total>21?'Bust!':`You have ${r.total}`,msg:`Your cards: ${r.cards.map(cardTxt).join('  ')}. Watch Jingles deal…`,em:'🃏',tone:'naughty'}); });
+  const playerRow = p => { const r=res.get(p.pid); return `<div class="prow"><span class="who">${av(p)} ${esc(p.name)}</span><span>${r.cards.map(x=>cardHTML(x)).join('')}</span><span class="hand">${bjLabel(r.total)}${r.swapped?` <small>(swapped ${r.swapped})</small>`:''}</span></div>`; };
+  // dealer plays: hits until 17 or more
+  const dh=[...dealer];
+  stage(`<div class="stage center"><div class="big display">Jingles plays…</div>${rows(dh, playerRow)}</div>`);
+  gameFoot(`Jingles shows ${bjTotal(dh)}.`);
+  await sleepRaw(1600);
+  while(bjTotal(dh)<17){ dh.push(draw()); stage(`<div class="stage center"><div class="big display">Jingles plays…</div>${rows(dh, playerRow)}</div>`); gameFoot(bjTotal(dh)>21?'Jingles busts!':`Jingles hits… ${bjTotal(dh)}.`); await sleepRaw(1300); }
+  const dt=bjTotal(dh);
+  const beats = p => { const t=res.get(p.pid).total; return t<=21 && (dt>21 || t>dt); };
+  stage(`<div class="stage center"><div class="big display">${dt>21?'Jingles busts!':`Jingles stands on ${dt}`}</div>${rows(dh, p=>playerRow(p).replace('class="prow"',`class="prow ${beats(p)?'win':'lose'}"`))}</div>`);
+  gameFoot(risk.some(beats)?'Some of you actually beat an elf. Impressive.':'The house always wins. The house is an elf.');
+  await pause(6);
+  return risk.filter(p=>!beats(p));
+}
+function bjLabel(t){ return t>21 ? `Bust (${t})` : t===21 ? '21!' : String(t); }
 
 /* ---------------- FINAL: THE SLEIGH RACE ---------------- */
 function trackHTML(){
   const G=CONFIG.RACE_GOAL;
   return `<div class="track">${Array.from({length:G+1},(_,i)=>`<div class="lane ${i===G?'goal':''}"><div class="lh">${i===G?'🏁 North Pole':i}</div>${(()=>{ const here=players().filter(p=>Math.min(p.pos,G)===i); return `<div class="pp ${here.length>16?'xdense':here.length>7?'dense':''}">${
-    here.map(p=>`<div class="racer ${p.status}"><span class="em">${p.emoji}</span><span class="nm">${esc(p.name)}</span></div>`).join('')}</div>`; })()}</div>`).join('')}</div>`;
+    here.map(p=>`<div class="racer ${p.status}"><span class="em">${av(p)}</span><span class="nm">${esc(p.name)}</span></div>`).join('')}</div>`; })()}</div>`).join('')}</div>`;
 }
 async function finalRace(){
   H.phase='final';
@@ -3094,21 +3405,27 @@ async function finalRace(){
     const opts = shuffle([...shuffle(cat.t).slice(0,nt).map(x=>({x,ok:true})), ...shuffle(cat.f).slice(0,3-nt).map(x=>({x,ok:false}))]);
     H.cur.final = opts;
     const all = players();
+    // Leader handicap: whoever is in first place (not tied with everyone) sees only 2 of the 3 answers
+    const top = Math.max(...all.map(p=>p.pos));
+    const leaders = all.some(p=>p.pos<top) ? all.filter(p=>p.pos===top) : [];
+    const shownFor = new Map();
+    all.forEach(p=>{ let idx=[0,1,2]; if(leaders.includes(p)){ idx.splice(rnd(3),1); } shownFor.set(p.pid, idx); });
     collect('final', all, {update:true});
-    all.forEach(p=>view(p,'final',{prompt:cat.p, opts:opts.map(o=>o.x), round:r+1}));
+    all.forEach(p=>{ const idx=shownFor.get(p.pid); view(p,'final',{prompt:cat.p, opts:idx.map(i=>opts[i].x), idx, leader:leaders.includes(p), round:r+1}); });
     const sec = CONFIG.RACE_TIME;
     stage(`<div class="qhead"><div class="qcat">Sleigh Race · Round ${r+1}</div></div>
       <div class="qtext">${esc(cat.p)}</div>
       <div class="fopts">${opts.map(o=>`<div class="fopt">${esc(o.x)}</div>`).join('')}</div>
+      ${leaders.length?`<div class="sub gold" style="text-align:center;margin:0 auto">🥇 ${leaders.map(p=>`${av(p)} ${esc(p.name)}`).join(', ')} ${leaders.length>1?'are':'is'} in first place, so they only see 2 answers this round.</div>`:''}
       ${timerHTML(sec)}${trackHTML()}`);
     gameFoot('Tap all that apply, then lock it in.');
     await countdown(sec);
     const c = endCollect();
     all.forEach(p=>{
-      const g=c.got.get(p.pid); const v = (g && Array.isArray(g.v)) ? g.v : [false,false,false];
-      const pts = opts.reduce((s,o,i)=> s + ((!!v[i])===o.ok ? 1:0), 0);
+      const idx=shownFor.get(p.pid); const g=c.got.get(p.pid); const v = (g && Array.isArray(g.v)) ? g.v : [];
+      const pts = idx.reduce((s,oi,j)=> s + ((!!v[j])===opts[oi].ok ? 1:0), 0);
       p.pos += pts; p.lastPts = pts; p.score += pts*20;
-      view(p,'wait',{title:`+${pts} space${pts===1?'':'s'}`,msg:`You're on space ${Math.min(p.pos,CONFIG.RACE_GOAL)} of ${CONFIG.RACE_GOAL}.`,em:pts===3?'🚀':pts===0?'🐌':'🛷',tone:p.status==='nice'?'nice':'naughty'});
+      view(p,'wait',{title:`+${pts} space${pts===1?'':'s'}`,msg:`You're on space ${Math.min(p.pos,CONFIG.RACE_GOAL)} of ${CONFIG.RACE_GOAL}.`,em:pts===idx.length?'🚀':pts===0?'🐌':'🛷',tone:p.status==='nice'?'nice':'naughty'});
     });
     stage(`<div class="qhead"><div class="qcat">Sleigh Race · Round ${r+1}</div></div>
       <div class="qtext">${esc(cat.p)}</div>
@@ -3125,21 +3442,52 @@ async function gameOver(){
   const ranked = players().sort((a,b)=> (b.pos-a.pos) || (b.score-a.score));
   ranked.forEach((p,i)=>view(p,'end',{place:i+1,total:ranked.length,winner:i===0,score:p.score}));
   const w = ranked[0];
-  const pod = (p,place,h)=> p?`<div class="pod"><div class="em">${p.emoji}</div><div style="font-size:2.6vh">${esc(p.name)}</div><div class="blk" style="height:${h}vh">${place}</div></div>`:'<div class="pod"></div>';
+  const pod = (p,place,h)=> p?`<div class="pod"><div class="em">${av(p)}</div><div style="font-size:2.6vh">${esc(p.name)}</div><div class="blk" style="height:${h}vh">${place}</div></div>`:'<div class="pod"></div>';
   stage(`<div class="stage center" style="gap:2.4vh">
     <div class="label gold" style="font-size:2.4vh">First to the North Pole</div>
-    <div class="huge display">${w?`${w.emoji} ${esc(w.name)} wins!`:'Merry Christmas!'}</div>
+    <div class="huge display">${w?`${av(w)} ${esc(w.name)} wins!`:'Merry Christmas!'}</div>
     ${w&&w.status==='naughty'?'<div class="sub red">…from the Naughty List! Santa is reconsidering everything.</div>':''}
     <div class="podium">${pod(ranked[1],2,14)}${pod(ranked[0],1,20)}${pod(ranked[2],3,10)}</div>
-    <div class="ranks">${ranked.map((p,i)=>`<div>${i+1}. ${p.emoji} ${esc(p.name)} <span style="opacity:.6">· space ${Math.min(p.pos,CONFIG.RACE_GOAL)} · ${p.score}🍪</span></div>`).join('')}</div>
+    <div class="ranks">${ranked.map((p,i)=>`<div>${i+1}. ${av(p)} ${esc(p.name)} <span style="opacity:.6">· space ${Math.min(p.pos,CONFIG.RACE_GOAL)} · ${p.score}🍪</span></div>`).join('')}</div>
   </div>`);
   foot(`<div class="elf"><span class="face">${ELF[1]}</span><span>Thanks for playing! Same guests can play again right away.</span></div>
     <div style="display:flex;gap:1vw"><button class="btn" onclick="playAgain()">Play again ▸</button></div>`);
 }
+function endGame(btn){
+  if(btn && !btn.dataset.armed){ btn.dataset.armed='1'; btn.textContent='Click again to end'; btn.style.borderColor='var(--naughty)';
+    setTimeout(()=>{ if(btn.isConnected){ delete btn.dataset.armed; btn.textContent='End game'; btn.style.borderColor=''; } },3000); return; }
+  if(!H.started) return;
+  H.aborted=true; C=null;
+  if(H.skip) doSkip();
+}
 function playAgain(){
   H.started=false; H.cur={}; C=null;
   players().forEach(p=>{ p.status='nice'; p.score=0; p.pos=0; p.late=false; view(p,'wait',lobbyWaitView(p)); });
-  renderLobby();
+  SOLO ? renderSoloMenu() : renderLobby();
+}
+
+/* ---------------- SOLO PRACTICE (no internet) ---------------- */
+function renderSoloMenu(){
+  H.phase='solo'; renderChips();
+  stage(`<div class="stage center" style="gap:2.4vh">
+    <div class="label gold" style="font-size:2.2vh">Mini-game practice</div>
+    <div class="big display">Pick a Naughty Room game</div>
+    <div class="sub">You play on the phone on the right, against three test elves. Your score doesn't count here, so try anything.</div>
+    <div class="soloGames">${Object.entries(GAMES).map(([k,g])=>`<button class="soloGame" onclick="practice('${k}')"><span class="em">${g.em}</span><b>${esc(g.name)}</b><span>${esc(g.rules)}</span></button>`).join('')}</div>
+  </div>`);
+  foot(`<div class="elf"><span class="face">${ELF[1]}</span><span>The real game runs these after someone on the Nice List gets a question wrong.</span></div><span></span>`);
+}
+function startSolo(){
+  app.innerHTML = `<div class="solo"><div id="hostapp"></div><div id="phoneapp"></div></div>`;
+  P.pid='solo'; P.name='You'; P.emoji='c3'; P.code='PRACTICE';
+  const me = {pid:'solo', conn:{open:true, send:m=>setTimeout(()=>onHostMsg(m),0)}, connected:true, bot:false, name:'You', emoji:'c3', score:0, status:'nice', pos:0, view:null, late:false};
+  P.conn = {open:true, send:m=>setTimeout(()=>onAct(me,m),0)}; P.connected=true;
+  H.players.set('solo', me);
+  startHost();
+  addBots(3);
+  view(me,'wait',lobbyWaitView(me));
+  const fromHash = ()=>{ const k=(location.hash||'').slice(1); if(GAMES[k] && !H.started) practice(k); };
+  setTimeout(fromHash, 600); addEventListener('hashchange', fromHash);
 }
 
 /* =====================================================================
@@ -3160,7 +3508,7 @@ function startPlayer(){
   P.pid = LS.get('hp_pid') || ('p'+Math.random().toString(36).slice(2,10)+Date.now().toString(36));
   LS.set('hp_pid', P.pid);
   P.name = LS.get('hp_name') || '';
-  P.emoji = LS.get('hp_emoji') || pick(EMOJIS);
+  P.emoji = LS.get('hp_emoji'); if(!EMOJIS.includes(P.emoji)) P.emoji = pick(EMOJIS.slice(0,11));
   P.code = (params.get('room')||LS.get('hp_room')||'').toUpperCase().slice(0,4);
   renderJoin('');
 }
@@ -3169,10 +3517,13 @@ function renderJoin(err){
     <div class="ptitle display">Holiday Party</div>
     <div class="field"><label>Room code</label><input id="code" class="code" maxlength="4" autocomplete="off" autocapitalize="characters" value="${esc(P.code)}"></div>
     <div class="field"><label>Your name</label><input id="name" maxlength="14" autocomplete="off" placeholder="e.g. Aunt Linda" value="${esc(P.name)}"></div>
-    <div class="field"><label>Pick your look</label><div class="emojis">${EMOJIS.map(e=>`<button class="${e===P.emoji?'on':''}" onclick="P.emoji='${e}';document.querySelectorAll('.emojis button').forEach(b=>b.classList.toggle('on',b.textContent==='${e}'))">${e}</button>`).join('')}</div></div>
+    <div class="field"><label>Pick your ornament</label><div class="emojis" id="orns"></div></div>
     <div class="err" id="err">${esc(err)}</div>
     <button class="pbtn" id="joinbtn" onclick="doJoin()">Join the party</button>
   </div></div>`;
+  const drawOrns = () => { const nm=$('#name').value||'?'; $('#orns').innerHTML = EMOJIS.map(e=>`<button type="button" class="${e===P.emoji?'on':''}" data-e="${e}" aria-label="ornament colour">${av({name:nm,emoji:e})}</button>`).join('');
+    document.querySelectorAll('#orns button').forEach(b=>b.onclick=()=>{ P.emoji=b.dataset.e; drawOrns(); }); };
+  $('#name').addEventListener('input', drawOrns); drawOrns();
 }
 function doJoin(){
   P.code = ($('#code').value||'').toUpperCase().replace(/[^A-Z]/g,'').slice(0,4);
@@ -3182,10 +3533,10 @@ function doJoin(){
   LS.set('hp_name',P.name); LS.set('hp_emoji',P.emoji); LS.set('hp_room',P.code);
   connect();
 }
-function connect(){
+async function connect(){
   showStatus('Connecting…','Finding your party at the North Pole.','spin');
-  if(P.peer && !P.peer.destroyed){ openConn(); return; }
-  const peer = new Peer(peerOptions()); P.peer = peer;
+  if(P.peer && !P.peer.destroyed && P.peer.open){ openConn(); return; }
+  const peer = new Peer(await peerOptions()); P.peer = peer;
   peer.on('open', ()=>openConn());
   peer.on('error', err=>{
     console.warn('peer error', err.type);
@@ -3198,7 +3549,7 @@ function connect(){
 }
 function openConn(){
   const conn = P.peer.connect(CONFIG.ID_PREFIX + P.code, {reliable:true}); P.conn = conn;
-  const to = setTimeout(()=>{ if(!conn.open){ try{conn.close()}catch(e){} if(P.everConnected) scheduleRetry(); else renderJoin('Couldn\'t connect. Check the room code and your internet, then try again.'); } }, 15000);
+  const to = setTimeout(()=>{ if(!conn.open){ try{conn.close()}catch(e){} if(P.everConnected) scheduleRetry(); else renderJoin('Found the room, but couldn\'t connect to the host. Try again, or switch to Wi-Fi if you\'re on cellular data.'); } }, 25000);
   conn.on('open', ()=>{ clearTimeout(to); P.connected=true; P.retry=0; conn.send({t:'join',pid:P.pid,name:P.name,emoji:P.emoji}); });
   conn.on('data', m=>onHostMsg(m));
   conn.on('close', ()=>{ if(P.conn!==conn) return; P.connected=false; if(!P.kicked) scheduleRetry(); });
@@ -3218,10 +3569,10 @@ function onHostMsg(m){
 function phoneShell(inner, you){
   const y = you||{};
   const st = y.status==='naughty' ? '<span class="red">Naughty</span>' : '<span class="mint">Nice</span>';
-  return `<div class="phone"><div class="ptop"><div class="me">${y.emoji||P.emoji} ${esc(y.name||P.name)}</div><div>${st} · ${y.score||0}🍪 · ${esc(P.code)}</div></div><div class="pmain">${inner}</div></div>`;
+  return `<div class="phone"><div class="ptop"><div class="me">${av({name:y.name||P.name, emoji:y.emoji||P.emoji})} ${esc(y.name||P.name)}</div><div>${st} · ${y.score||0}🍪 · ${esc(P.code)}</div></div><div class="pmain">${inner}</div></div>`;
 }
 function showStatus(title,msg,kind){
-  app.innerHTML = phoneShell(`<div class="ptitle">${esc(title)}</div>${kind==='spin'?'<div class="spin"></div>':''}<div class="pmsg">${esc(msg)}</div>`, P.lastYou);
+  proot().innerHTML = phoneShell(`<div class="ptitle">${esc(title)}</div>${kind==='spin'?'<div class="spin"></div>':''}<div class="pmsg">${esc(msg)}</div>`, P.lastYou);
 }
 function send(a, v, done){ if(P.conn && P.conn.open) P.conn.send({t:'act',a,v,done}); }
 
@@ -3229,41 +3580,52 @@ function renderView(v, d){
   P.lastYou = d.you; P.view = v; P.d = d;
   if(navigator.vibrate && (v==='pick'||v==='memory'||v==='math'||v==='final')) try{navigator.vibrate(40)}catch(e){}
   if(v==='wait'){
-    app.innerHTML = phoneShell(`<div class="status ${d.tone||''}"><div class="em">${d.em||'🎄'}</div><div class="ptitle" style="margin:8px 0">${esc(d.title||'')}</div><div class="pmsg">${esc(d.msg||'')}</div></div>`, d.you);
+    proot().innerHTML = phoneShell(`<div class="status ${d.tone||''}"><div class="em">${d.em||'🎄'}</div><div class="ptitle" style="margin:8px 0">${esc(d.title||'')}</div><div class="pmsg">${esc(d.msg||'')}</div></div>`, d.you);
   } else if(v==='pick'){
-    const cls = d.style==='abcd' ? '' : (d.cols===5?'c5':d.cols===3?'c3':d.cols>=2?'c2':'');
-    app.innerHTML = phoneShell(`<div class="label" style="text-align:center">${esc(d.title||'')}</div>
+    const cls = d.style==='abcd' ? '' : (d.cols===5?'c5':d.cols===4?'c4':d.cols===3?'c3':d.cols>=2?'c2':'');
+    proot().innerHTML = phoneShell(`<div class="label" style="text-align:center">${esc(d.title||'')}</div>
       ${d.prompt?`<div class="ptitle" style="font-size:21px">${esc(d.prompt)}</div>`:''}
       <div class="choices ${cls}">${d.options.map((o,i)=>`<button class="choice ${d.style==='abcd'?'o'+i:''} ${d.center||d.style!=='abcd'?'center':''}" onclick="send('${d.act}',${i})">${d.style==='abcd'?`<span class="k">${'ABCD'[i]}</span>`:''}${esc(o)}</button>`).join('')}</div>`, d.you);
   } else if(v==='memory'){
     P.seq=[];
     const draw=()=>{ $('#seqin').innerHTML = P.seq.length? P.seq.map(i=>d.symbols[i]).join(' ') : '<span style="opacity:.4;font-size:16px">Tap in order…</span>'; $('#seqsub').disabled = P.seq.length!==d.len; $('#seqcount').textContent=`${P.seq.length} / ${d.len}`; };
-    app.innerHTML = phoneShell(`<div class="ptitle">Tap the order you saw</div><div class="label" style="text-align:center" id="seqcount"></div><div class="seqin" id="seqin"></div>
+    proot().innerHTML = phoneShell(`<div class="ptitle">Tap the order you saw</div><div class="label" style="text-align:center" id="seqcount"></div><div class="seqin" id="seqin"></div>
       <div class="choices c2">${d.symbols.map((s,i)=>`<button class="choice center" style="font-size:40px" data-i="${i}">${s}</button>`).join('')}</div>
       <div class="choices c2"><button class="pbtn ghost" id="sequndo">Undo</button><button class="pbtn" id="seqsub">Lock in</button></div>`, d.you);
     document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{ if(P.seq.length<d.len){ P.seq.push(+b.dataset.i); draw(); } });
     $('#sequndo').onclick=()=>{ P.seq.pop(); draw(); };
     $('#seqsub').onclick=()=>send('memory', P.seq);
     draw();
+  } else if(v==='cards'){
+    P.swap=new Set();
+    const red = c => c.s===1||c.s===2;
+    const tot = () => bjTotal(d.cards);
+    proot().innerHTML = phoneShell(`<div class="ptitle">Jingles' Blackjack</div>
+      <div class="pmsg" style="font-size:15px">Jingles is showing <b class="gold">${esc(d.dealerUp)}</b>. Your total: <b class="gold">${tot()}</b><br>Tap cards to swap them. You get one chance.</div>
+      <div class="pcards two">${d.cards.map((c,i)=>`<button class="pcard ${red(c)?'red':''}" data-c="${i}"><b>${RANKS[c.r]||c.r}</b><span>${SUITS[c.s]}</span></button>`).join('')}</div>
+      <button class="pbtn" id="pdraw">Keep both cards</button>`, d.you);
+    const upd=()=>{ $('#pdraw').textContent = P.swap.size ? `Swap ${P.swap.size===2?'both cards':'1 card'}` : 'Keep both cards'; };
+    document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{ const i=+b.dataset.c; P.swap.has(i)?P.swap.delete(i):P.swap.add(i); b.classList.toggle('swap',P.swap.has(i)); upd(); });
+    $('#pdraw').onclick=()=>send('swap',[...P.swap]);
   } else if(v==='math'){
     P.num='';
     const draw=()=>{ $('#ro').textContent=P.num||' '; };
-    app.innerHTML = phoneShell(`<div class="pmsg">${esc(d.prompt)}</div><div class="ptitle">${esc(d.eq)} = ?</div><div class="readout" id="ro"></div>
+    proot().innerHTML = phoneShell(`<div class="pmsg">${esc(d.prompt)}</div><div class="ptitle">${esc(d.eq)} = ?</div><div class="readout" id="ro"></div>
       <div class="keypad">${[1,2,3,4,5,6,7,8,9,'⌫',0,'✓'].map(k=>`<button data-k="${k}" ${k==='✓'?'style="background:var(--red);border:0"':''}>${k}</button>`).join('')}</div>`, d.you);
     document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{ const k=b.dataset.k;
       if(k==='⌫') P.num=P.num.slice(0,-1); else if(k==='✓'){ if(P.num!=='') send('math', +P.num); return; } else if(P.num.length<4) P.num+=k; draw(); });
     draw();
   } else if(v==='final'){
-    P.sel=[false,false,false];
-    app.innerHTML = phoneShell(`<div class="label" style="text-align:center">Sleigh Race · Round ${d.round}</div><div class="ptitle" style="font-size:22px">${esc(d.prompt)}</div><div class="pmsg" style="font-size:14px">Tap every answer that fits</div>
+    P.sel=d.opts.map(()=>false);
+    proot().innerHTML = phoneShell(`<div class="label" style="text-align:center">Sleigh Race · Round ${d.round}</div><div class="ptitle" style="font-size:22px">${esc(d.prompt)}</div><div class="pmsg" style="font-size:14px">${d.leader?'🥇 You\'re in first place, so you only get 2 answers. ':''}Tap every answer that fits</div>
       <div class="choices">${d.opts.map((o,i)=>`<button class="tog" data-i="${i}"><span>${esc(o)}</span><span class="box"></span></button>`).join('')}</div>
       <button class="pbtn" id="flock">Lock it in</button>`, d.you);
     document.querySelectorAll('.tog').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i; P.sel[i]=!P.sel[i]; b.classList.toggle('on',P.sel[i]); b.querySelector('.box').textContent=P.sel[i]?'✓':''; send('final',P.sel,false); });
-    $('#flock').onclick=()=>{ send('final',P.sel,true); app.innerHTML = phoneShell(`<div class="status"><div class="em">🔒</div><div class="ptitle">Locked in!</div><div class="pmsg">Watch your sleigh on the big screen.</div></div>`, d.you); };
+    $('#flock').onclick=()=>{ send('final',P.sel,true); proot().innerHTML = phoneShell(`<div class="status"><div class="em">🔒</div><div class="ptitle">Locked in!</div><div class="pmsg">Watch your sleigh on the big screen.</div></div>`, d.you); };
     send('final',P.sel,false);
   } else if(v==='end'){
     const ord = n => n+(['th','st','nd','rd'][(n%100-20)%10]||['th','st','nd','rd'][n%100]||'th');
-    app.innerHTML = phoneShell(`<div class="status ${d.winner?'nice':''}"><div class="em">${d.winner?'🏆':d.place<=3?'🎉':'🎄'}</div>
+    proot().innerHTML = phoneShell(`<div class="status ${d.winner?'nice':''}"><div class="em">${d.winner?'🏆':d.place<=3?'🎉':'🎄'}</div>
       <div class="ptitle display" style="margin:8px 0">${d.winner?'You win!':ord(d.place)+' place'}</div>
       <div class="pmsg">${d.score} cookies earned. Merry Christmas!</div></div><div class="pmsg" style="font-size:14px">Stay on this page to play again.</div>`, d.you);
   }
@@ -3271,8 +3633,11 @@ function renderView(v, d){
 
 /* ---------------- BOOT ---------------- */
 (function boot(){
+  injectOrnamentDefs();
+  ELF[1] = av({name:'Jingles', emoji:'c2'});
   const isFile = location.protocol==='file:';
-  if(params.has('host') || isFile) startHost();
+  if(SOLO) startSolo();
+  else if(params.has('host') || isFile) startHost();
   else if(params.has('room') || params.has('play')) startPlayer();
   else startLanding();
 })();
